@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio HTML</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Laboratorio de Estructura HTML</h1>
+</header>
+
+
+<div id="contenedor">
+
+    <section id="seccion1">
+        <h2>Introducción</h2>
+        <p>Esta sección explica el propósito general del proyecto y la estructura básica del documento.</p>
+        <button onclick="mostrarMensaje('Introducción')">Mostrar mensaje</button>
+    </section>
+
+  
+    <section id="seccion2">
+        <h2>Contenido Principal</h2>
+        <p>En esta parte se desarrolla la información más importante del sitio.</p>
+
+
+        <article>
+            <h3>Artículo Informativo</h3>
+            <p>
+                Este es un artículo dentro de la segunda sección. 
+                Aquí podemos resaltar <span class="resaltado">una parte del texto importante</span> utilizando CSS.
+            </p>
+            <button onclick="mostrarMensaje('Artículo')">Mostrar mensaje</button>
+        </article>
+    </section>
+
+    
+    <section id="seccion3">
+        <h2>Conclusiones</h2>
+        <p>En esta sección describimos el cierre del contenido presentado en el sitio web.</p>
+        <button onclick="mostrarMensaje('Conclusiones')">Mostrar mensaje</button>
+    </section>
+
+</div>
+
+<nav>
+    <ul>
+        <li><a href="#seccion1">Introducción</a></li>
+        <li><a href="#seccion2">Contenido Principal</a></li>
+        <li><a href="#seccion3">Conclusiones</a></li>
+    </ul>
+</nav>
+
+<footer>
+    <p>Laboratorio HTML & CSS & JS - 2025</p>
+</footer>
+
+</body>
+</html>
